@@ -164,6 +164,12 @@
       "kind": "software",
       "path": ".",
       "branch": "main"
+    },
+    {
+      "repo": "cozyting",
+      "kind": "software",
+      "path": ".",
+      "branch": "main"
     }
   ]
 }
