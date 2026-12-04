@@ -170,6 +170,12 @@
       "kind": "software",
       "path": ".",
       "branch": "main"
+    },
+    {
+      "repo": "cockpit-tools",
+      "kind": "software",
+      "path": ".",
+      "branch": "main"
     }
   ]
 }
