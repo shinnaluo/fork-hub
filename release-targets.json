@@ -176,6 +176,12 @@
       "kind": "software",
       "path": ".",
       "branch": "main"
+    },
+    {
+      "repo": "KeiOS",
+      "kind": "software",
+      "path": ".",
+      "branch": "master"
     }
   ]
 }
